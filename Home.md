@@ -59,15 +59,15 @@ Beispiele:
 
 `# linuxmuster-client-extras-setup --type login -i` gibt die Scripte aus, die in der Reihenfolge entsprechend ihrer vorangestellten Zahl beim Anmelden ausgeführt werden.
  Die Ausgabe könnte so aussehen:
-    client#  linuxmuster-client-extras-setup --type login -i
-    insgesamt 0
-    lrwxrwxrwx 1 25 Sep 21 17:54 010-setup-virtualbox -> /usr/bin/setup-virtualbox
-    lrwxrwxrwx 1 28 Sep 21 17:54 020-set-default-printer -> /usr/bin/set-default-printer
-    lrwxrwxrwx 1 26 Sep 21 17:54 030-setup-italc-rooms -> /usr/bin/setup-italc-rooms
-    lrwxrwxrwx 1 29 Sep 21 17:54 040-create-desktop-icons -> /usr/bin/create-desktop-icons
-    lrwxrwxrwx 1 32 Sep 21 17:54 060-run-vm-printer-splitter -> /usr/bin/run-vm-printer-splitter
-    lrwxrwxrwx 1 31 Sep 21 17:54 070-run-vm-printer-spooler -> /usr/bin/run-vm-printer-spooler
-    lrwxrwxrwx 1 19 Okt 26 16:00 090-xhost-root -> /usr/bin/xhost-root''
+     client#  linuxmuster-client-extras-setup --type login -i
+     insgesamt 0
+     lrwxrwxrwx 1 25 Sep 21 17:54 010-setup-virtualbox -> /usr/bin/setup-virtualbox
+     lrwxrwxrwx 1 28 Sep 21 17:54 020-set-default-printer -> /usr/bin/set-default-printer
+     lrwxrwxrwx 1 26 Sep 21 17:54 030-setup-italc-rooms -> /usr/bin/setup-italc-rooms
+     lrwxrwxrwx 1 29 Sep 21 17:54 040-create-desktop-icons -> /usr/bin/create-desktop-icons
+     lrwxrwxrwx 1 32 Sep 21 17:54 060-run-vm-printer-splitter -> /usr/bin/run-vm-printer-splitter
+     lrwxrwxrwx 1 31 Sep 21 17:54 070-run-vm-printer-spooler -> /usr/bin/run-vm-printer-spooler
+     lrwxrwxrwx 1 19 Okt 26 16:00 090-xhost-root -> /usr/bin/xhost-root''
 
 
 `# linuxmuster-client-extras-setup --type login --on /usr/bin/meinscript.sh --order 035` fügt das Script ''/usr/bin/meinscript.sh'' mit der vorangestellten Zahl ''035'' in den Anmeldeablauf der Scripte ein.
