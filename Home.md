@@ -59,6 +59,7 @@ Beispiele:
 
 `# linuxmuster-client-extras-setup --type login -i` gibt die Scripte aus, die in der Reihenfolge entsprechend ihrer vorangestellten Zahl beim Anmelden ausgeführt werden.
  Die Ausgabe könnte so aussehen:
+
      client#  linuxmuster-client-extras-setup --type login -i
      insgesamt 0
      lrwxrwxrwx 1 25 Sep 21 17:54 010-setup-virtualbox -> /usr/bin/setup-virtualbox
@@ -196,7 +197,7 @@ Die Warnung lautet in etwa: "Das, was sie gerade speichern ist beim nächten Anm
 
 Das Script arbeitet nicht Rekursiv: Das Anlegen des Verzeichnisses $HOME/mydir wird bemerkt, die darin enthaltene Datei $HOME/mydir/myscript bleibt aber unbemerkt.
 
-Die Liste der ausgenommenen Dateien kann bei Bedarf erweitert werden. Bitte dazu ein Ticket anlegen im [Bugtracker](http://www.linuxmuster.net/flyspray).
+Die Liste der ausgenommenen Dateien kann bei Bedarf erweitert werden. Bitte dazu ein Ticket anlegen im [Bugtracker](https://github.com/linuxmuster/linuxmuster-client-extras/issues).
 
 ## Script ''show-server-information''
 
